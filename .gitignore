@@ -56,3 +56,6 @@ models/*/checkpoint-*/training_args.bin
 
 # Dataset cache
 dataset/
+
+# AI
+.claude
